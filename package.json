@@ -1,0 +1,15 @@
+{
+  "name": "kingdom-clairity-living",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Kingdom Clairity Living, LLC website and landing-page app",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
